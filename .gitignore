@@ -1,0 +1,23 @@
+# Node modules (dependencias)
+node_modules/
+
+# Playwright test results
+test-results/
+playwright-report/
+*.webm
+*.mp4
+*.png
+
+# VSCode settings
+.vscode/
+
+# Logs
+*.log
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Entornos / configuración local
+.env
+*.env
